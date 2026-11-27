@@ -15,7 +15,11 @@ external_components:
   # See https://github.com/m5stack/esphome-yaml/tree/main/components/es8311 for info
   # FIXME: Can I remove this and just set `use_mclk: false`? Looks like that's already set
   - id: upstream_m5stack
-    source: github://m5stack/esphome-yaml/components@main
+  - source:
+      type: git
+      url: https://github.com/m5stack/esphome-yaml
+      path: components
+      ref: main
     components: [es8311]
     refresh: 1d
   # https://github.com/esphome/esphome/pull/14389

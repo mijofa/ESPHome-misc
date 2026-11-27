@@ -15,7 +15,11 @@ substitutions:
   # FIXME: Is it worth making any of the pin definitions into variables?
 
 external_components:
-  - source: github://m5stack/esphome-yaml/components@main
+  - source:
+      type: git
+      url: https://github.com/m5stack/esphome-yaml
+      path: components
+      ref: main
     components:
       - lp5562
     refresh: 1d

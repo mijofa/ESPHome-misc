@@ -16,7 +16,11 @@ substitutions:
   sendspin_buffer_size: 25000
 
 external_components:
-  - source: github://m5stack/esphome-yaml/components@main
+  - source:
+      type: git
+      url: https://github.com/m5stack/esphome-yaml
+      path: components
+      ref: main
     components:
       # I couldn't find mention of this in m5stack's docs, but I found it somewhere online and it made things work.
       # Without this, the amp turned on and silent/static came out during playback, but no actual audio
